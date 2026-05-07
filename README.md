@@ -19,7 +19,6 @@ Ce projet compare **4 algorithmes de Machine Learning** répartis en deux tâche
 machine-learning-notebooks/
 ├── linear_regression.ipynb    # Régression Linéaire Multiple (King County)
 ├── NB.ipynb                   # Naive Bayes avancé (Wine Quality)
-├── naive_bayes.ipynb          # Naive Bayes basique
 ├── SVM.ipynb                  # Support Vector Machine (Wine Quality)
 ├── RL-TD.ipynb                # Reinforcement Learning — Temporal Difference
 └── README.md
